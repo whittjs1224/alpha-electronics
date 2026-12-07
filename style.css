@@ -1,0 +1,54 @@
+/* style.css - styles for the Alpha Electronics shop. */
+
+/* Brand color for the navigation bar and footer */
+.bg-navy {
+    background-color: #0b2545;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+
+/* ------------ Product Cards ------------ */
+
+/* Hide the part of the image that grows outside its box on hover */
+.img-wrapper {
+    overflow: hidden;
+    border-top-left-radius: .375rem;
+    border-top-right-radius: .375rem;
+}
+
+/* Smooth animation for the hover effect */
+.product-img {
+    width: 100%; 
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* Hover effect: enlarge and brighten the image */
+.product-card:hover .product-img {
+    transform: scale(1.12);
+    filter: brightness(1.15);
+}
+
+/* Lift the whole card slightly on hover */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.price {
+    color: #1f7ae0;
+    font-size: 1.25rem;
+}
+
+
+/* -------------- Footer -------------- */
+
+.footer-logo {
+    max-width: 110px;
+}
